@@ -1,0 +1,4 @@
+,Ship Mode,Segment,Country,State,Region,Postal Code,Category,Sub-Category,Sales,Quantity,Discount
+0,Second Class,Consumer,India,Madhya Pradesh,Central,452001,Furniture,Chair,3500,2,0.1
+1,Standard Class,Corporate,India,Maharashtra,West,400001,Technology,Laptop,58000,5,0.2
+2,First Class,Home Office,India,Karnataka,South,560001,Office Supplies,Paper,1200,10,0.05
